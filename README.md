@@ -19,7 +19,7 @@ Before you start, review the Arduino Reference page on [`analogRead()`](https://
     - Delay 250 ms between each cycle.
     - Keep running forever.
 
-Use the video below as a reference.
+No need to shoot a video on this one!
 
 ### Step Three: Debug and Submit
 
